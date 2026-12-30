@@ -1,0 +1,22 @@
+{
+  "framework": null,
+  "regions": [
+    "icn1"
+  ],
+  "functions": {
+    "api/live.mjs": {
+      "maxDuration": 300
+    }
+  },
+  "headers": [
+    {
+      "source": "/img/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    }
+  ]
+}
